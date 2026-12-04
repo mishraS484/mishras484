@@ -39,7 +39,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nilmishra227-web&theme=tokyonight&hide_border=false&border_radius=10" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=mishra484-web&theme=tokyonight&hide_border=false&border_radius=10" alt="GitHub streak" />
 </p>
 
 ## 📈 Contribution Graph
