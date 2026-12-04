@@ -1,46 +1,55 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Sujit Mishra — Web &amp; Front-End Showcase Banner" width="100%" />
-</div>
+<h1 align="center">Hi 👋 I'm Sujit Mishra</h1>
 
-<h1 align="center">Sujit Mishra</h1>
 <p align="center">
-  <b>First-Year BCA Student (CCLMS, MAKAUT)</b> • Front-End &amp; Web Foundations<br/>
-  Building clean web interfaces with HTML, CSS &amp; stepping into JavaScript • Exploring C, Linux &amp; Blockchain • Building openly with AI
+  <b>BCA Undergraduate • Web Developer in Progress • Blockchain Enthusiast</b>
 </p>
 
 <p align="center">
-  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.upwork.com/freelancers/YOUR-UPWORK-ID"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1200&color=3B82F6&center=true&vCenter=true&width=520&lines=Learning+in+Public;Building+with+HTML%2C+CSS+%26+JS;Exploring+Blockchain" alt="Typing SVG" />
 </p>
 
-<br/>
-
-<h2 align="center">⚡ What I'm Focused On</h2>
-
-<table align="center">
-  <tr>
-    <td valign="middle" width="62%">
-      <b>🌱 Core Web &amp; Logic:</b> Moving from HTML &amp; CSS into <b>JavaScript</b> while building C fundamentals.<br/><br/>
-      <b>🚀 Portfolio in Progress:</b> Crafting a personal portfolio step by step with visual polish and clear structure.<br/><br/>
-      <b>⛓️ Curiosity &amp; Systems:</b> Exploring <b>Blockchain</b> concepts alongside daily Linux &amp; Git workflows.<br/><br/>
-      <b>🤖 Transparent AI Workflow:</b> Using AI as a collaborator to learn faster, brainstorm, and debug—openly and intentionally.<br/><br/>
-      <b>💬 Open to Connect:</b> Always happy to talk front-end craft, C, and learning in public.
-    </td>
-    <td align="center" valign="middle" width="38%">
-      <img src="assets/dev.svg" alt="Developer workspace illustration" width="300" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<h2 align="center">🛠️ Core Stack &amp; Workflow</h2>
+## 🌐 Connect with Me
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,c,git,github,vscode,linux&perline=8" alt="HTML, CSS, JavaScript, C, Git, GitHub, VS Code, Linux" />
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/X_(TWITTER)-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://www.instagram.com/YOUR-INSTA"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://discord.com/users/YOUR-DISCORD-ID"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+## 💻 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,html,css,js,git,github,vscode,linux,bash,windows&perline=10" alt="Tech icons" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/BASH-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nilmishra227-web&theme=tokyonight&hide_border=false&border_radius=10" alt="GitHub streak" />
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nilmishra227-web&theme=tokyo-night&hide_border=true&custom_title=Sujit%20Mishra's%20Contribution%20Graph" alt="Contribution graph" />
+</p>
+
+## ✍️ Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote" />
+</p>
